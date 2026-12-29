@@ -301,8 +301,8 @@
       "id": "PFACE33",
       "number": 33,
       "original_number": 48,
-      "title": "愛玩手機",
-      "text": "最後一個玩手機或手機有出聲的被畫。",
+      "title": "愛玩手機有錢",
+      "text": "最後一個玩手機或手機有出聲的人，跟每人收 50。",
       "use_random_pattern": true,
       "fixed_pattern": null
     },
@@ -464,7 +464,7 @@
       "number": 51,
       "original_number": null,
       "title": "綠色幸運波",
-      "text": "本局最先棄牌的人，要被畫隨機圖。",
+      "text": "本局最先棄牌的人，可以指定一人畫隨機圖。",
       "use_random_pattern": true,
       "fixed_pattern": null
     },

@@ -750,7 +750,7 @@
       "number": 68,
       "type": "money",
       "title": "葫蘆大餐",
-      "text": "有人中葫蘆，全桌一人給 50 加菜錢。",
+      "text": "有人中葫蘆，贏家給全桌一人 50 加菜錢。",
       "related_to_money": true,
       "effect_timing": "抽牌後立即結算",
       "immediate_this_round": false
@@ -779,8 +779,8 @@
       "id": "POTHER71",
       "number": 71,
       "type": "money",
-      "title": "第一個棄牌",
-      "text": "這局第一個棄牌的人，付 20 到下把底池。",
+      "title": "第一個棄牌收錢",
+      "text": "這局第一個棄牌的人，跟每人收 20 勇氣費。",
       "related_to_money": true,
       "effect_timing": "抽牌後立即結算",
       "immediate_this_round": false
