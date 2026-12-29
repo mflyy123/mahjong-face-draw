@@ -402,6 +402,14 @@
       "text": "下一局聽牌要翻出來，聽什麼牌大家都看得到。",
       "money_effect": "不加減錢；下一局聽牌翻出來",
       "changes_money": false
+    },
+    {
+      "id": "NEW23",
+      "type": "money",
+      "title": "看手機有錢",
+      "text": "這局看手機的人，跟每人收一台。",
+      "money_effect": "看手機者向每人收一台",
+      "changes_money": true
     }
   ],
   "draw_pattern_policy": {
