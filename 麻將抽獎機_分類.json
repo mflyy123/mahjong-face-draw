@@ -394,6 +394,62 @@
       "text": "下一局任意吃牌，誰打的牌都可以吃，但要按順序來。",
       "money_effect": "不加減錢；下一局任意吃牌，按順序",
       "changes_money": false
+    },
+    {
+      "id": "NEW14",
+      "type": "special",
+      "title": "白板萬能",
+      "text": "下一局白板當萬能牌，可代替任何牌；白板不能碰、不能槓。",
+      "money_effect": "不加減錢；下一局白板萬能",
+      "changes_money": false
+    },
+    {
+      "id": "NEW15",
+      "type": "special",
+      "title": "不能吃",
+      "text": "下一局只能碰、槓、胡，不能吃牌。",
+      "money_effect": "不加減錢；下一局不能吃",
+      "changes_money": false
+    },
+    {
+      "id": "NEW16",
+      "type": "special",
+      "title": "只能自摸",
+      "text": "下一局放槍不算胡，只能自摸胡牌。",
+      "money_effect": "不加減錢；下一局只能自摸",
+      "changes_money": false
+    },
+    {
+      "id": "NEW17",
+      "type": "special",
+      "title": "明牌打",
+      "text": "下一局所有人手牌攤開打，誰聽什麼一清二楚。",
+      "money_effect": "不加減錢；下一局明牌打",
+      "changes_money": false
+    },
+    {
+      "id": "NEW18",
+      "type": "special",
+      "title": "盲摸",
+      "text": "下一局摸牌不能看，用手摸是什麼牌就打什麼，喊碰、吃、胡才翻開確認。",
+      "money_effect": "不加減錢；下一局盲摸",
+      "changes_money": false
+    },
+    {
+      "id": "NEW19",
+      "type": "special",
+      "title": "發財萬能",
+      "text": "下一局發財當萬能牌，可代替任何牌；發財不能碰、不能槓。",
+      "money_effect": "不加減錢；下一局發財萬能",
+      "changes_money": false
+    },
+    {
+      "id": "NEW20",
+      "type": "special",
+      "title": "紅中萬能",
+      "text": "下一局紅中當萬能牌，可代替任何牌；紅中不能碰、不能槓。",
+      "money_effect": "不加減錢；下一局紅中萬能",
+      "changes_money": false
     }
   ],
   "draw_pattern_policy": {
