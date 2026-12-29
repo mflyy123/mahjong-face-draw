@@ -3,13 +3,13 @@
   "source_file": "德州撲克抽獎機_所有選項.txt",
   "source_basis": "扣除單純畫臉任務後的功能、金錢、資格、倍率或局內規則；已補充到 50 張，其中 10 張 SAFE 不加減籌碼。",
   "counts": {
-    "other_rules": 66,
-    "money_rules": 42,
+    "other_rules": 67,
+    "money_rules": 43,
     "safe_rules": 2,
     "special_rules": 22,
-    "related_to_money": 64,
+    "related_to_money": 65,
     "not_related_to_money": 2,
-    "immediate_this_round": 66
+    "immediate_this_round": 67
   },
   "other_rules": [
     {
@@ -727,6 +727,14 @@
       "related_to_money": true,
       "effect_timing": "抽牌後立即結算",
       "immediate_this_round": false
+    },
+    {
+      "id": "POTHER49",
+      "type": "money",
+      "title": "奇偶對決",
+      "text": "往下翻一張,奇數男生放50去底池,偶數女生放50去底池。",
+      "money_effect": "奇偶決定男女放50到底池",
+      "changes_money": true
     }
   ]
 }
