@@ -458,6 +458,14 @@
       "text": "下一局胡牌的人不下莊，繼續打到有人胡第二次才結束。",
       "money_effect": "不加減錢；下一局胡了再來",
       "changes_money": false
+    },
+    {
+      "id": "NEW22",
+      "type": "special",
+      "title": "聽牌翻出來",
+      "text": "下一局聽牌要翻出來，聽什麼牌大家都看得到。",
+      "money_effect": "不加減錢；下一局聽牌翻出來",
+      "changes_money": false
     }
   ],
   "draw_pattern_policy": {
