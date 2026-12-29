@@ -3,13 +3,13 @@
   "source_file": "德州撲克抽獎機_所有選項.txt",
   "source_basis": "扣除單純畫臉任務後的功能、金錢、資格、倍率或局內規則；已補充到 50 張，其中 10 張 SAFE 不加減籌碼。",
   "counts": {
-    "other_rules": 73,
+    "other_rules": 66,
     "money_rules": 42,
-    "safe_rules": 9,
+    "safe_rules": 2,
     "special_rules": 22,
-    "related_to_money": 53,
-    "not_related_to_money": 20,
-    "immediate_this_round": 58
+    "related_to_money": 64,
+    "not_related_to_money": 2,
+    "immediate_this_round": 66
   },
   "other_rules": [
     {
@@ -471,83 +471,6 @@
       "title": "荷包結界",
       "text": "荷包開防護罩，本局 SAFE，不加減籌碼。",
       "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER43",
-      "number": 43,
-      "original_number": null,
-      "type": "safe",
-      "title": "洗牌休息站",
-      "text": "牌桌暫停收費，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER44",
-      "number": 44,
-      "original_number": null,
-      "type": "safe",
-      "title": "財神喝咖啡",
-      "text": "財神先坐一下，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER45",
-      "number": 45,
-      "original_number": null,
-      "type": "safe",
-      "title": "籌碼冷靜期",
-      "text": "籌碼全員冷靜，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER46",
-      "number": 46,
-      "original_number": null,
-      "type": "safe",
-      "title": "和平攤牌",
-      "text": "大家和平攤牌，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER47",
-      "number": 47,
-      "original_number": null,
-      "type": "safe",
-      "title": "今晚不破防",
-      "text": "錢包沒有破防，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER48",
-      "number": 48,
-      "original_number": null,
-      "type": "safe",
-      "title": "幸運防彈衣",
-      "text": "穿上幸運防彈衣，本局 SAFE，不加減籌碼。",
-      "related_to_money": false,
-      "effect_timing": "本局即刻生效",
-      "immediate_this_round": true
-    },
-    {
-      "id": "POTHER49",
-      "number": 49,
-      "original_number": null,
-      "type": "safe",
-      "title": "奇偶對決",
-      "text": "往下翻一張,奇數男生放50去底池,偶數女生放50去底池。",
-      "related_to_money": true,
       "effect_timing": "本局即刻生效",
       "immediate_this_round": true
     },
