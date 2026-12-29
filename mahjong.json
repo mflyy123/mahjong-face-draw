@@ -370,6 +370,30 @@
       "text": "自摸胡牌時，三家一人多付一台烤肉錢；放槍的人不用加。",
       "money_effect": "自摸三家各多付一台",
       "changes_money": true
+    },
+    {
+      "id": "NEW11",
+      "type": "special",
+      "title": "自由市場",
+      "text": "下一局所有人任意拿牌、任意摸牌，想要什麼牌自己拿。",
+      "money_effect": "不加減錢；下一局所有人任意拿牌、任意摸牌",
+      "changes_money": false
+    },
+    {
+      "id": "NEW12",
+      "type": "special",
+      "title": "想摸就摸",
+      "text": "下一局任意摸牌，不用照順序，輪到誰想摸就摸。",
+      "money_effect": "不加減錢；下一局任意摸牌",
+      "changes_money": false
+    },
+    {
+      "id": "NEW13",
+      "type": "special",
+      "title": "誰打誰吃",
+      "text": "下一局任意吃牌，誰打的牌都可以吃，但要按順序來。",
+      "money_effect": "不加減錢；下一局任意吃牌，按順序",
+      "changes_money": false
     }
   ],
   "draw_pattern_policy": {
