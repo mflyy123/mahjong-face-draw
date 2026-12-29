@@ -407,8 +407,8 @@
       "id": "NEW23",
       "type": "money",
       "title": "看手機有錢",
-      "text": "這局看手機的人，跟每人收一台。",
-      "money_effect": "看手機者向每人收一台",
+      "text": "這局最後看手機的人，跟每人收一台。",
+      "money_effect": "最後看手機者向每人收一台",
       "changes_money": true
     }
   ],
