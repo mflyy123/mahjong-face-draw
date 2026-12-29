@@ -410,6 +410,30 @@
       "text": "這局最後看手機的人，跟每人收一台。",
       "money_effect": "最後看手機者向每人收一台",
       "changes_money": true
+    },
+    {
+      "id": "NEW24",
+      "type": "money",
+      "title": "風字都有台",
+      "text": "本局風牌、字牌都有台。",
+      "money_effect": "風字都有台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW25",
+      "type": "money",
+      "title": "花牌都有台",
+      "text": "本局花牌都有台。",
+      "money_effect": "花牌都有台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW26",
+      "type": "money",
+      "title": "單一牌種六支",
+      "text": "本局單一牌種達到 6 支，多一台。",
+      "money_effect": "單一牌種達6支多一台",
+      "changes_money": true
     }
   ],
   "draw_pattern_policy": {
