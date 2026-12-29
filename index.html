@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>畫臉抽選機</title>
+  <link rel="stylesheet" href="style.css?v=16">
+</head>
+<body>
+  <main class="app">
+    <nav class="mode-tabs" aria-label="功能選擇">
+      <button class="mode-tab" type="button" data-mode="mahjong">麻將</button>
+      <button class="mode-tab" type="button" data-mode="poker">德州樸克</button>
+      <button class="mode-tab" type="button" data-mode="patterns">抽選畫臉圖形</button>
+      <button id="home-update-data-button" class="mode-tab update-mode-tab" type="button">手動更新資料庫</button>
+    </nav>
+
+    <section class="machine" aria-labelledby="app-title">
+
+      <section id="mahjong-view" class="draw-board mode-view active" aria-live="polite">
+        <article class="result-panel money-panel">
+          <div class="panel-label">
+            <span class="dot money-dot"></span>
+            <span id="primary-panel-label">遊戲加碼</span>
+          </div>
+          <h2 id="money-title">準備抽選</h2>
+          <p id="money-text">每次會抽出 1 個金錢、SAFE 或特殊局內規則。</p>
+          <p id="money-effect" class="effect-text">按下抽選開始。</p>
+        </article>
+
+        <article class="result-panel face-panel">
+          <div class="panel-label">
+            <span class="dot face-dot"></span>
+            畫臉任務
+          </div>
+          <h2 id="face-title">準備抽選</h2>
+          <p id="face-condition">每次會抽出 1 個畫臉條件。</p>
+          <p id="face-pattern" class="pattern-text">如果沒有指定圖案，會自動從圖案池抽一個。</p>
+          <div class="mini-pattern-preview" aria-label="畫臉圖形視意圖">
+            <div class="mini-face">
+              <img id="mahjong-pattern-image" class="pattern-image" alt="">
+              <span id="mahjong-pattern-visual">?</span>
+            </div>
+            <p id="mahjong-pattern-hint">視意圖會顯示在這裡。</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="pattern-view" class="pattern-draw mode-view" aria-live="polite">
+        <h1 class="pattern-mode-title">抽圖形</h1>
+        <article class="result-panel pattern-panel">
+          <div class="panel-label">
+            <span class="dot pattern-dot"></span>
+            圖形抽選
+          </div>
+          <div class="pattern-preview" aria-hidden="true">
+            <div class="preview-face">
+              <img id="pattern-image" class="pattern-image" alt="">
+              <span id="pattern-visual">?</span>
+            </div>
+          </div>
+          <h2 id="standalone-pattern-title">準備抽選</h2>
+          <p id="standalone-pattern-meta">共 108 個圖形，一輪不重複。</p>
+          <p id="standalone-pattern-hint" class="pattern-text">按下抽選開始。</p>
+        </article>
+      </section>
+
+
+      <div class="controls primary-controls">
+        <button id="draw-button" class="draw-button" type="button">開始抽選</button>
+        <button id="reset-button" class="icon-button" type="button" aria-label="重置本輪抽選" title="重置本輪抽選">↻</button>
+      </div>
+
+      <section class="status-grid" aria-label="抽選狀態">
+        <div>
+          <span id="primary-count-label">遊戲加碼剩餘</span>
+          <strong id="money-count">-</strong>
+        </div>
+        <div>
+          <span id="secondary-count-label">畫臉條件剩餘</span>
+          <strong id="face-count">-</strong>
+        </div>
+        <div>
+          <span id="third-count-label">圖案池</span>
+          <strong id="pattern-count">-</strong>
+        </div>
+      </section>
+
+      <div class="bottom-nav">
+        <button id="back-button" class="back-button" type="button">回主選單</button>
+      </div>
+
+      <footer class="hero-footer">
+        <div class="tool-row">
+          <div class="data-tools">
+            <span id="data-status" class="data-status">使用內建資料</span>
+          </div>
+        </div>
+
+        <div class="title-row">
+          <div>
+            <p id="app-eyebrow" class="eyebrow">MAHJONG FACE DRAW</p>
+            <h1 id="app-title">今晚聽牌不聽話</h1>
+          </div>
+          <div class="tile-stack" aria-hidden="true">
+            <span id="hero-card-1">東</span>
+            <span id="hero-card-2">發</span>
+            <span id="hero-card-3">中</span>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js?v=16"></script>
+</body>
+</html>

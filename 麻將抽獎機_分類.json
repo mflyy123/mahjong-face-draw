@@ -1,0 +1,737 @@
+{
+  "title": "今晚聽牌不聽話｜麻將抽獎機抽選資料",
+  "source_file": "麻將抽獎機_所有選項.txt",
+  "source_url": "https://mahjong-lucky-draw.cuicu2019.chatgpt.site/",
+  "source_basis": "依文字檔內容整理；網站只作為介面參考",
+  "draw_flow": {
+    "per_draw": {
+      "money_rules": 1,
+      "draw_pattern_policy": 1
+    },
+    "face_pattern_rule": "抽到 draw_pattern_policy.condition_rules 之後，如果 fixed_pattern 有值就使用該圖案；如果 fixed_pattern 為 null，就從 draw_pattern_policy.random_face_patterns 隨機選 1 個圖案。"
+  },
+  "money_rules": [
+    {
+      "id": "O03",
+      "type": "money",
+      "title": "五筒扮四筒",
+      "text": "這局贏家有四、五筒，可以多一台。",
+      "money_effect": "贏家符合條件可多收一台",
+      "changes_money": true
+    },
+    {
+      "id": "O04",
+      "type": "money",
+      "title": "無賴",
+      "text": "這局贏家只能收一半的錢。",
+      "money_effect": "贏家收款減半",
+      "changes_money": true
+    },
+    {
+      "id": "O14",
+      "type": "money",
+      "title": "大黑屋",
+      "text": "拍賣名牌包，二手價砍一半；當局贏家只能贏一半的錢。",
+      "money_effect": "當局贏家收款減半",
+      "changes_money": true
+    },
+    {
+      "id": "O17",
+      "type": "special",
+      "title": "大風吹",
+      "text": "下一局在莊家開門前，每人拿出 3 張不要的給下一家。",
+      "money_effect": "不加減錢；下一局換牌流程",
+      "changes_money": false
+    },
+    {
+      "id": "O18",
+      "type": "money",
+      "title": "雪上加霜",
+      "text": "當局贏家可以再跟每個人收一台的錢。",
+      "money_effect": "贏家向每人加收一台",
+      "changes_money": true
+    },
+    {
+      "id": "O19",
+      "type": "money",
+      "title": "樂善好施",
+      "text": "當局贏家要布施給每人一台的錢。",
+      "money_effect": "贏家付給每人一台",
+      "changes_money": true
+    },
+    {
+      "id": "O20",
+      "type": "money",
+      "title": "慈濟功德會",
+      "text": "當局贏家要拿出 一台 放到下一把底池。",
+      "money_effect": "贏家拿出一台放入下一把底池",
+      "changes_money": true
+    },
+    {
+      "id": "O21",
+      "type": "money",
+      "title": "幸運數字 7",
+      "text": "當局贏家有 7 的牌，可以多一台（不可累加）。",
+      "money_effect": "贏家符合條件可多收一台，不可累加",
+      "changes_money": true
+    },
+    {
+      "id": "O23",
+      "type": "money",
+      "title": "出老千被抓",
+      "text": "當局贏家放下除了底之外的台錢，當作下一把的底池。",
+      "money_effect": "贏家除底之外的台錢轉入下一把底池",
+      "changes_money": true
+    },
+    {
+      "id": "O30",
+      "type": "money",
+      "title": "酒駕",
+      "text": "這局有碰超過 2 次的人，罰款一台放到下一把底池。",
+      "money_effect": "碰超過 2 次者罰一台放入下一把底池",
+      "changes_money": true
+    },
+    {
+      "id": "O31",
+      "type": "money",
+      "title": "踩到狗屎",
+      "text": "這局留下 2台 底池。",
+      "money_effect": "留下 2台 作為底池",
+      "changes_money": true
+    },
+    {
+      "id": "O32",
+      "type": "money",
+      "title": "我只有500",
+      "text": "贏家當局最多拿走 $500，其餘放在底池。",
+      "money_effect": "贏家最多拿走 500 元，其餘轉入底池",
+      "changes_money": true
+    },
+    {
+      "id": "M01",
+      "type": "money",
+      "title": "財神路過",
+      "text": "當局贏家可以跟每個人多收 1台。",
+      "money_effect": "贏家向每人加收 1台",
+      "changes_money": true
+    },
+    {
+      "id": "M02",
+      "type": "money",
+      "title": "荷包破洞",
+      "text": "當局放槍的人多付 2台 到底池。",
+      "money_effect": "放槍者額外付 2台 到底池",
+      "changes_money": true
+    },
+    {
+      "id": "M03",
+      "type": "money",
+      "title": "莊家請客",
+      "text": "當局莊家不管輸贏，都要拿出 1台 放到下一把底池。",
+      "money_effect": "莊家固定付 1台 到底池",
+      "changes_money": true
+    },
+    {
+      "id": "M04",
+      "type": "money",
+      "title": "小確幸",
+      "text": "當局贏家如果自摸，每人少付 1台。",
+      "money_effect": "自摸贏家向每人少收 1台",
+      "changes_money": true
+    },
+    {
+      "id": "M05",
+      "type": "money",
+      "title": "天公疼憨人",
+      "text": "當局輸家比贏家風牌少的人少付一台。",
+      "money_effect": "風牌少者少付一台",
+      "changes_money": true
+    },
+    {
+      "id": "M06",
+      "type": "money",
+      "title": "買路財",
+      "text": "當局第一個碰牌的人要拿出 1台 放到下一把底池。",
+      "money_effect": "第一個碰牌者付 1台 到底池",
+      "changes_money": true
+    },
+    {
+      "id": "M07",
+      "type": "money",
+      "title": "發財車開走",
+      "text": "當局贏家手上有發財，可以多收一台。",
+      "money_effect": "贏家有發財可多收一台",
+      "changes_money": true
+    },
+    {
+      "id": "M08",
+      "type": "money",
+      "title": "存錢筒",
+      "text": "當局每個人各放 1台 到下一把底池。",
+      "money_effect": "每人付 1台 到底池",
+      "changes_money": true
+    },
+    {
+      "id": "M09",
+      "type": "money",
+      "title": "月底吃土",
+      "text": "當局輸最多的人少付 2台，但要把 1台 放到下一把底池。",
+      "money_effect": "輸最多者少付 2台，另付 1台 到底池",
+      "changes_money": true
+    },
+    {
+      "id": "M10",
+      "type": "special",
+      "title": "贏家人人打",
+      "text": "下把贏家要被每個人抽換一張牌。",
+      "money_effect": "不加減錢；下一把贏家被每人抽換一張牌",
+      "changes_money": false
+    },
+    {
+      "id": "M11",
+      "type": "special",
+      "title": "贏家沒人性",
+      "text": "下把贏家可以對每個人抽換一張牌。",
+      "money_effect": "不加減錢；下一把贏家可對每人抽換一張牌",
+      "changes_money": false
+    },
+    {
+      "id": "M12",
+      "type": "special",
+      "title": "輸家補助",
+      "text": "下把輸家可以對贏家抽換二張牌。",
+      "money_effect": "不加減錢；下一把輸家可對贏家抽換二張牌",
+      "changes_money": false
+    },
+    {
+      "id": "M13",
+      "type": "money",
+      "title": "吹什麼風",
+      "text": "現在什麼風，對應那家要拿 1台 放到下一把底池；東 1 莊家、南 2、西 3、北 4。",
+      "money_effect": "依目前風向指定座位付 1台 到下一把底池",
+      "changes_money": true
+    },
+    {
+      "id": "S01",
+      "type": "safe",
+      "title": "有拜有保庇",
+      "text": "香火有到，本局 SAFE，錢包免驚。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S02",
+      "type": "safe",
+      "title": "神明請假",
+      "text": "神明今日不審案，本局 SAFE，沒人加罰。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S03",
+      "type": "safe",
+      "title": "風平浪靜",
+      "text": "浪沒起，財也不動，本局只畫臉。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S04",
+      "type": "safe",
+      "title": "佛系打牌",
+      "text": "輸贏隨緣，本局只畫臉，台數不增不減。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S05",
+      "type": "safe",
+      "title": "今天不宜破財",
+      "text": "黃曆說先不要，本局只畫臉，荷包過關。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S06",
+      "type": "safe",
+      "title": "荷包休息日",
+      "text": "荷包宣布放假，本局只畫臉，不上班。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S07",
+      "type": "safe",
+      "title": "財神下班了",
+      "text": "財神打卡下班，本局只畫臉，明天請早。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S08",
+      "type": "safe",
+      "title": "和平共處",
+      "text": "大家握手言和，本局只畫臉，錢留原地。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S09",
+      "type": "safe",
+      "title": "祖先有交代",
+      "text": "祖先托夢說冷靜，本局只畫臉，別動錢。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "S10",
+      "type": "safe",
+      "title": "錢包鎖起來",
+      "text": "錢包已上鎖，本局只畫臉，誰都別想加碼。",
+      "money_effect": "不加減錢",
+      "changes_money": false
+    },
+    {
+      "id": "NEW01",
+      "type": "money",
+      "title": "門清獎學金",
+      "text": "這局門清胡牌的人多收一台，沒門清就沒事。",
+      "money_effect": "門清胡牌多收一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW02",
+      "type": "money",
+      "title": "花牌給紅包",
+      "text": "花牌最多的人，付一台到下把底池。",
+      "money_effect": "花牌最多付一台到底池",
+      "changes_money": true
+    },
+    {
+      "id": "NEW03",
+      "type": "money",
+      "title": "手機電量尾數",
+      "text": "贏家手機電量尾數，單數付一台給輸家，雙數跟輸家多收一台。",
+      "money_effect": "電量尾數決定付或收一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW04",
+      "type": "money",
+      "title": "LINE 未讀尾數",
+      "text": "贏家 LINE 未讀訊息尾數，單數付一台給輸家，雙數跟輸家多收一台。",
+      "money_effect": "未讀尾數決定付或收一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW05",
+      "type": "money",
+      "title": "花牌大戶稅",
+      "text": "手上花牌最多的人，付給花牌最少的人一台。",
+      "money_effect": "花牌最多付最少一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW06",
+      "type": "money",
+      "title": "聽牌沒胡安慰獎",
+      "text": "聽牌到最後沒胡的人，贏家分他一台。",
+      "money_effect": "贏家分聽牌沒胡者一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW07",
+      "type": "money",
+      "title": "莊家連莊加碼",
+      "text": "莊家連莊成功多收一台；被拉下莊多付一台。",
+      "money_effect": "連莊多收一台，下莊多付一台",
+      "changes_money": true
+    },
+    {
+      "id": "NEW08",
+      "type": "money",
+      "title": "字牌收藏家",
+      "text": "手上字牌超過 4 張的人，付一台到下把底池。",
+      "money_effect": "字牌超過4張付一台到底池",
+      "changes_money": true
+    },
+    {
+      "id": "NEW09",
+      "type": "money",
+      "title": "摸牌手氣王",
+      "text": "這局摸到最多花牌的人，免付這局輸的一半。",
+      "money_effect": "摸最多花牌免付一半",
+      "changes_money": true
+    },
+    {
+      "id": "NEW10",
+      "type": "money",
+      "title": "自摸三家烤肉",
+      "text": "自摸胡牌時，三家一人多付一台烤肉錢；放槍的人不用加。",
+      "money_effect": "自摸三家各多付一台",
+      "changes_money": true
+    }
+  ],
+  "draw_pattern_policy": {
+    "condition_rules": [
+      {
+        "id": "F-M01",
+        "title": "佛說不可說",
+        "condition": "這局有喊碰的人",
+        "action": "被所有人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M02",
+        "title": "啞巴吃黃連",
+        "condition": "下一局沒報出打出牌的人",
+        "action": "馬上被所有人畫一筆",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M05",
+        "title": "看著我的眼睛說",
+        "condition": "所有猜錯贏家抽到牌類的人",
+        "action": "贏家抽一張牌讓所有人猜，要說是萬、筒、條、風、花哪一類牌；猜錯的人要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M06",
+        "title": "樹枝孤鳥",
+        "condition": "這局牌裡沒有一鳥的人",
+        "action": "被有一鳥的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M07",
+        "title": "朋友順啦",
+        "condition": "這局所有人",
+        "action": "被沒有碰牌的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M08",
+        "title": "倒反天罡",
+        "condition": "這局贏家",
+        "action": "被所有人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M09",
+        "title": "好大的官威",
+        "condition": "這局贏家",
+        "action": "被畫包龍星",
+        "fixed_pattern": "包龍星"
+      },
+      {
+        "id": "F-M10",
+        "title": "孔明借東風",
+        "condition": "這局沒有風牌的人",
+        "action": "被有風牌的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M11",
+        "title": "萬萬不能",
+        "condition": "這局有萬子超過 3 張的人",
+        "action": "被所有人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M12",
+        "title": "當我們筒在一起",
+        "condition": "這局筒子少於 6 張的人",
+        "action": "被畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M13",
+        "title": "條條大路通羅馬",
+        "condition": "這局所有人",
+        "action": "被條子超過 6 張的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M15",
+        "title": "沒四千萬不要出門",
+        "condition": "當局沒有 4 張萬子以上的人",
+        "action": "被所有人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M16",
+        "title": "花花世界",
+        "condition": "這局所有人",
+        "action": "被超過 3 張花的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M22",
+        "title": "滿江紅",
+        "condition": "這局所有人",
+        "action": "被牌裡最多紅色的人畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M24",
+        "title": "勝者為王",
+        "condition": "這局贏家",
+        "action": "被所有人合力寫一個「王」字",
+        "fixed_pattern": "一個「王」字"
+      },
+      {
+        "id": "F-M25",
+        "title": "色字頭上一把刀",
+        "condition": "這局所有人",
+        "action": "被贏家寫一個刀字",
+        "fixed_pattern": "一個刀字"
+      },
+      {
+        "id": "F-M26",
+        "title": "通宵打牌",
+        "condition": "這局所有人",
+        "action": "被贏家畫黑眼圈",
+        "fixed_pattern": "一對黑眼圈"
+      },
+      {
+        "id": "F-M27",
+        "title": "鬍說八道",
+        "condition": "這局所有人",
+        "action": "被贏家畫鬍子兩撇",
+        "fixed_pattern": "兩撇八字鬍"
+      },
+      {
+        "id": "F-M28",
+        "title": "不求上進",
+        "condition": "這局贏家如果是雞胡，或所有人如果贏家不是雞胡",
+        "action": "雞胡時贏家被所有人畫；不是雞胡時所有人被贏家畫",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-M29",
+        "title": "大胃王",
+        "condition": "這局所有人",
+        "action": "被吃超過兩次的贏家畫兩筆",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R01",
+        "title": "手上有萬子超過 3 張的人",
+        "condition": "手上有萬子超過 3 張的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R02",
+        "title": "手上有風牌的人",
+        "condition": "手上有風牌的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R03",
+        "title": "這局贏家",
+        "condition": "這局贏家",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R04",
+        "title": "這局放槍的人",
+        "condition": "這局放槍的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R05",
+        "title": "碰牌超過 2 次的人",
+        "condition": "碰牌超過 2 次的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R06",
+        "title": "吃牌超過 2 次的人",
+        "condition": "吃牌超過 2 次的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R07",
+        "title": "沒有花牌的人",
+        "condition": "沒有花牌的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R08",
+        "title": "手上筒子最多的人",
+        "condition": "手上筒子最多的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R09",
+        "title": "手上條子最少的人",
+        "condition": "手上條子最少的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R10",
+        "title": "這局的莊家",
+        "condition": "這局的莊家",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R11",
+        "title": "最後一個摸牌的人",
+        "condition": "最後一個摸牌的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R12",
+        "title": "花牌最少的人",
+        "condition": "花牌最少的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R13",
+        "title": "第一個喊碰的人",
+        "condition": "第一個喊碰的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R14",
+        "title": "最後一個喊胡的人",
+        "condition": "最後一個喊胡的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R15",
+        "title": "手上單數牌最多的人",
+        "condition": "手上單數牌最多的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R16",
+        "title": "手上有一筒的人",
+        "condition": "手上有一筒的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R17",
+        "title": "手上有白板的人",
+        "condition": "手上有白板的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R18",
+        "title": "這局花牌最多的人",
+        "condition": "這局花牌最多的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R19",
+        "title": "這局最晚丟牌的人",
+        "condition": "這局最晚丟牌的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R20",
+        "title": "手機電量最低的人",
+        "condition": "手機電量最低的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R21",
+        "title": "手機電量最多的人",
+        "condition": "手機電量最多的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R22",
+        "title": "剛最後一個看手機或手機有出聲音的人",
+        "condition": "你在看手機",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      },
+      {
+        "id": "F-R23",
+        "title": "手上有三花的人",
+        "condition": "三花牌襪子",
+        "action": "要被畫上三花牌襪子",
+        "fixed_pattern": "襪子"
+      },
+      {
+        "id": "F-R24",
+        "title": "現在坐在莊家左邊的人",
+        "condition": "現在坐在莊家左邊的人",
+        "action": "要被畫上隨機圖案",
+        "fixed_pattern": null
+      }
+    ],
+    "random_face_patterns": [
+      "一顆愛心",
+      "一個「王」字",
+      "一對黑眼圈",
+      "兩撇八字鬍",
+      "兩坨腮紅",
+      "一隻小烏龜",
+      "一道閃電",
+      "三根貓咪鬍鬚",
+      "一朵小花",
+      "一顆星星",
+      "一個豬鼻子和兩個超大鼻孔",
+      "兩根捲捲的鼻毛",
+      "一張香腸嘴",
+      "一對海苔粗眉毛",
+      "一條超直的一字眉",
+      "額頭上的第三隻眼",
+      "額頭上的 Wi-Fi 訊號",
+      "只剩一格的電池圖案",
+      "一個假的 QR Code",
+      "一個箭靶",
+      "兩條瀑布眼淚",
+      "嘴角流下來的口水",
+      "臉頰旁的一團臭屁雲",
+      "一條超高的禿頭髮際線",
+      "三根倔強的瀏海",
+      "兩根外星人天線",
+      "一張裂到耳邊的小丑笑臉",
+      "嘴巴上的拉鍊",
+      "半張臉的魚鱗",
+      "兩條麵條鬍鬚",
+      "額頭上的紅綠燈",
+      "一張麻將紅中",
+      "額頭上的大「V」字",
+      "額頭上的大「發」字",
+      "一圈蚊香螺旋",
+      "一張嘟起來的魚嘴",
+      "兩顆大門牙",
+      "一副翹到天上的鬍子",
+      "一片偵探單眼鏡",
+      "一個海盜眼罩",
+      "兩個錢字符號",
+      "一對熊貓眼",
+      "左右臉各一顆骰子",
+      "一條蜈蚣眉毛",
+      "一個歪掉的皇冠",
+      "一隻趴在額頭上的壁虎",
+      "一個「禁止胡牌」標誌",
+      "一張迷你麻將桌"
+    ]
+  }
+}

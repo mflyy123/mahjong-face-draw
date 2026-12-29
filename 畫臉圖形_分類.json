@@ -1,0 +1,2438 @@
+{
+  "title": "抽選畫臉圖形分類",
+  "source_files": [
+    "麻將抽獎機_分類.json",
+    "德州撲克抽獎機_所有選項.txt"
+  ],
+  "usage": {
+    "random_pick": "抽選畫臉圖形功能可直接從 patterns 隨機抽 1 個。",
+    "visual_note": "visual 是簡單視意圖，不代表正式美術；draw_hint 是畫在臉上的參考方式。",
+    "placement_note": "placement_options 是建議畫的位置；抽選時會從陣列中隨機選 1 個，讓臉、手心、手背分散使用。"
+  },
+  "patterns": [
+    {
+      "id": "MJ001",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一顆愛心",
+      "visual": "♡",
+      "draw_hint": "畫在臉頰或額頭，線條簡單。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj001.jpg"
+    },
+    {
+      "id": "MJ002",
+      "category": "mahjong_poker",
+      "source": "mahjong_original",
+      "title": "一個「王」字",
+      "visual": "王",
+      "draw_hint": "額頭中央寫王字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj002.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "MJ003",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一對黑眼圈",
+      "visual": "◉ ◉",
+      "draw_hint": "兩眼外圈畫粗圓。",
+      "placement_options": [
+        "眼周",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj003.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "MJ004",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩撇八字鬍",
+      "visual": "八",
+      "draw_hint": "鼻下左右各一撇鬍子。",
+      "placement_options": [
+        "鼻下",
+        "嘴邊",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj004.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "MJ005",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩坨腮紅",
+      "visual": "● ●",
+      "draw_hint": "兩頰畫圓形腮紅。",
+      "placement_options": [
+        "雙頰",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj005.jpg",
+      "variant_group": "cheeks"
+    },
+    {
+      "id": "MJ006",
+      "category": "q_animals",
+      "source": "mahjong_original",
+      "title": "一隻小烏龜",
+      "visual": "龜",
+      "draw_hint": "額頭畫圓殼和小頭。",
+      "placement_options": [
+        "手背",
+        "手心",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/mj006.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "MJ007",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一道閃電",
+      "visual": "⚡",
+      "draw_hint": "臉側畫鋸齒閃電。",
+      "placement_options": [
+        "額頭側邊",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj007.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ008",
+      "category": "q_animals",
+      "source": "mahjong_original",
+      "title": "三根貓咪鬍鬚",
+      "visual": "=^=",
+      "draw_hint": "鼻子兩側各畫三條短線。",
+      "placement_options": [
+        "鼻子兩側",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj008.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "MJ009",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一朵小花",
+      "visual": "✿",
+      "draw_hint": "臉頰畫五瓣小花。",
+      "placement_options": [
+        "左臉頰",
+        "手心",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/mj009.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ010",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一顆星星",
+      "visual": "☆",
+      "draw_hint": "額頭或眼角畫星星。",
+      "placement_options": [
+        "右臉頰",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj010.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ011",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一個豬鼻子和兩個超大鼻孔",
+      "visual": "鼻",
+      "draw_hint": "鼻尖畫橢圓，裡面兩個大點。",
+      "placement_options": [
+        "鼻尖",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/mj011.jpg"
+    },
+    {
+      "id": "MJ012",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩根捲捲的鼻毛",
+      "visual": "〰〰",
+      "draw_hint": "鼻孔下方畫兩條捲線。",
+      "placement_options": [
+        "鼻下",
+        "下巴",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj012.jpg"
+    },
+    {
+      "id": "MJ013",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一張香腸嘴",
+      "visual": "ε",
+      "draw_hint": "嘴唇外圍畫厚厚橢圓。",
+      "placement_options": [
+        "嘴邊",
+        "下巴",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj013.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "MJ015",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "星球小徽章",
+      "visual": "◎",
+      "draw_hint": "臉頰畫一顆小星球，加一圈環和兩顆小星星。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "variant_group": "space"
+    },
+    {
+      "id": "MJ016",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "額頭上的第三隻眼",
+      "visual": "◉",
+      "draw_hint": "額頭中央畫一顆眼睛。",
+      "placement_options": [
+        "額頭中央",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/mj016.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "MJ017",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "額頭上的 Wi-Fi 訊號",
+      "visual": "⌒⌒⌒",
+      "draw_hint": "額頭畫三層弧線。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj017-wi-fi.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ018",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "只剩一格的電池圖案",
+      "visual": "▯▮",
+      "draw_hint": "額頭畫低電量電池。",
+      "placement_options": [
+        "額頭側邊",
+        "手心",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj018.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ019",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一個假的 QR Code",
+      "visual": "▦",
+      "draw_hint": "臉頰畫方格假 QR Code。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj019-qr-code.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ020",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一個箭靶",
+      "visual": "◎",
+      "draw_hint": "臉頰畫同心圓靶心。",
+      "placement_options": [
+        "臉頰中央",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj020.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ021",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩條瀑布眼淚",
+      "visual": "╥ ╥",
+      "draw_hint": "眼下畫兩條長淚線。",
+      "placement_options": [
+        "眼下",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj021.jpg",
+      "variant_group": "tears_sweat"
+    },
+    {
+      "id": "MJ022",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "嘴角流下來的口水",
+      "visual": " drool",
+      "draw_hint": "嘴角畫一條水滴線。",
+      "placement_options": [
+        "嘴角",
+        "下巴",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj022.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "MJ024",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一條超高的禿頭髮際線",
+      "visual": "⌒",
+      "draw_hint": "額頭上方畫高髮際線。",
+      "placement_options": [
+        "額頭上方",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/mj024.jpg"
+    },
+    {
+      "id": "MJ025",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "三根倔強的瀏海",
+      "visual": "///",
+      "draw_hint": "額頭畫三根短瀏海。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj025.jpg"
+    },
+    {
+      "id": "MJ026",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "兩根外星人天線",
+      "visual": "⌒o o⌒",
+      "draw_hint": "額頭上方畫兩根天線。",
+      "placement_options": [
+        "額頭兩側",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj026.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ027",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一張裂到耳邊的小丑笑臉",
+      "visual": "笑",
+      "draw_hint": "嘴角左右延伸大笑線。",
+      "placement_options": [
+        "嘴角兩側",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj027.jpg"
+    },
+    {
+      "id": "MJ028",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "嘴巴上的拉鍊",
+      "visual": "XXX",
+      "draw_hint": "嘴上畫短橫線和齒狀拉鍊。",
+      "placement_options": [
+        "嘴巴上",
+        "下巴",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj028.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "MJ029",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "半張臉的魚鱗",
+      "visual": ")))",
+      "draw_hint": "一側臉頰畫重疊半圓鱗片。",
+      "placement_options": [
+        "半邊臉頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj029.jpg"
+    },
+    {
+      "id": "MJ030",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩條麵條鬍鬚",
+      "visual": "〰 〰",
+      "draw_hint": "鼻下畫兩條垂下波浪鬍。",
+      "placement_options": [
+        "鼻下",
+        "嘴邊",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj030.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "MJ031",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "額頭上的紅綠燈",
+      "visual": "●●●",
+      "draw_hint": "額頭畫三顆直排圓點。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj031.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ032",
+      "category": "mahjong_poker",
+      "source": "mahjong_original",
+      "title": "一張麻將紅中",
+      "visual": "中",
+      "draw_hint": "畫小麻將牌框，中央寫中。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj032.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "MJ033",
+      "category": "mahjong_poker",
+      "source": "mahjong_original",
+      "title": "一隻小鳥",
+      "visual": "小鳥",
+      "draw_hint": "臉頰畫一隻簡單小鳥。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj033.jpg"
+    },
+    {
+      "id": "MJ034",
+      "category": "mahjong_poker",
+      "source": "mahjong_original",
+      "title": "額頭上的大「發」字",
+      "visual": "發",
+      "draw_hint": "額頭寫發字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj034.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "MJ035",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "一圈蚊香螺旋",
+      "visual": "◎",
+      "draw_hint": "臉頰畫螺旋線。",
+      "placement_options": [
+        "臉頰中央",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/mj035.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ036",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一張嘟起來的魚嘴",
+      "visual": "3",
+      "draw_hint": "嘴外畫嘟嘴輪廓。",
+      "placement_options": [
+        "嘴邊",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj036.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "MJ037",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "兩顆大門牙",
+      "visual": "▯▯",
+      "draw_hint": "嘴下畫兩顆方形門牙。",
+      "placement_options": [
+        "嘴下",
+        "下巴",
+        "手背"
+      ],
+      "image": "assets/face-patterns/mj037.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "MJ038",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一副翹到天上的鬍子",
+      "visual": "↗ ↖",
+      "draw_hint": "鼻下鬍子兩端往上翹。",
+      "placement_options": [
+        "鼻下",
+        "嘴角",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj038.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "MJ039",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一片偵探單眼鏡",
+      "visual": " monocle",
+      "draw_hint": "單眼外畫圓框和短鍊。",
+      "placement_options": [
+        "單眼周圍",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/mj039.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "MJ040",
+      "category": "classic_face",
+      "source": "mahjong_original",
+      "title": "一個海盜眼罩",
+      "visual": "◐",
+      "draw_hint": "一眼畫黑眼罩和斜線。",
+      "placement_options": [
+        "單眼周圍",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/mj040.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "MJ041",
+      "category": "cartoon_symbols",
+      "source": "mahjong_original",
+      "title": "兩個錢字符號",
+      "visual": "$$",
+      "draw_hint": "兩頰各畫一個錢符號。",
+      "placement_options": [
+        "雙頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj041.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "MJ043",
+      "category": "mahjong_poker",
+      "source": "mahjong_original",
+      "title": "左右臉各一顆骰子",
+      "visual": "⚂ ⚄",
+      "draw_hint": "兩頰各畫一顆骰子。",
+      "placement_options": [
+        "左右臉頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/mj043.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "MJ044",
+      "category": "q_cartoon",
+      "source": "mahjong_original",
+      "title": "小南瓜笑臉",
+      "visual": "瓜",
+      "draw_hint": "臉頰畫小南瓜，補上三角眼和彎彎笑嘴。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "下巴"
+      ],
+      "variant_group": "pumpkin"
+    },
+    {
+      "id": "MJ046",
+      "category": "q_animals",
+      "source": "mahjong_original",
+      "title": "一隻趴在額頭上的壁虎",
+      "visual": "蜥",
+      "draw_hint": "額頭畫小身體和四隻腳。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "臉側"
+      ],
+      "image": "assets/face-patterns/mj046.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK013",
+      "category": "q_animals",
+      "source": "poker_face_file",
+      "title": "走失乳牛",
+      "visual": "斑",
+      "draw_hint": "單色畫兩塊不規則斑點，鼻下加小環。",
+      "placement_options": [
+        "嘴邊",
+        "下巴",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/pk013.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK014",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "害羞惡魔",
+      "visual": "^^",
+      "draw_hint": "單色畫兩支小角，兩頰短腮紅線。",
+      "placement_options": [
+        "眉毛位置",
+        "額頭",
+        "手背"
+      ],
+      "image": "assets/face-patterns/pk014.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK015",
+      "category": "q_animals",
+      "source": "poker_face_file",
+      "title": "禮貌鯊魚",
+      "visual": "△△△",
+      "draw_hint": "單色在嘴角畫三顆小三角牙。",
+      "placement_options": [
+        "額頭",
+        "眉毛位置",
+        "手心"
+      ],
+      "image": "assets/face-patterns/pk015.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK017",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "破產富翁",
+      "visual": "$",
+      "draw_hint": "單片眼鏡、細鬍子、倒金幣。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/pk017.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK018",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "微笑土豆",
+      "visual": "芽",
+      "draw_hint": "單色兩頰各畫三顆小芽，嘴下短笑線。",
+      "placement_options": [
+        "額頭側邊",
+        "手心",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/pk018.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK020",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "珍珠奶茶妖怪",
+      "visual": "●●●",
+      "draw_hint": "單色兩頰畫小圓珍珠，下巴加彎吸管。",
+      "placement_options": [
+        "臉頰中央",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/pk020.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK021",
+      "category": "cartoon_symbols",
+      "source": "poker_face_file",
+      "title": "導航失靈",
+      "visual": "↺",
+      "draw_hint": "鼻尖方向箭頭，額頭繞圈路線。",
+      "placement_options": [
+        "眼下",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/pk021.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "PK022",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "鬍子公主",
+      "visual": "♕",
+      "draw_hint": "珍珠皇冠配捲捲八字鬍。",
+      "placement_options": [
+        "嘴角",
+        "下巴",
+        "手背"
+      ],
+      "image": "assets/face-patterns/pk022.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "PK023",
+      "category": "q_animals",
+      "source": "poker_face_file",
+      "title": "下雨青蛙",
+      "visual": "雨",
+      "draw_hint": "單色畫兩個鼻孔，眉上各一朵小雨雲。",
+      "placement_options": [
+        "臉側",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/pk023.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK025",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "披薩預言家",
+      "visual": "△",
+      "draw_hint": "額頭披薩三角，臉頰神秘星星。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/pk025.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK026",
+      "category": "q_cartoon",
+      "source": "poker_face_file",
+      "title": "冰淇淋甜筒臉",
+      "visual": "冰",
+      "draw_hint": "臉頰畫甜筒三角形，上方加一球冰淇淋和小糖粒。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰"
+      ],
+      "variant_group": "dessert"
+    },
+    {
+      "id": "PK027",
+      "category": "q_animals",
+      "source": "poker_face_file",
+      "title": "宇宙蝸牛",
+      "visual": "◎⌯",
+      "draw_hint": "單色畫一個螺旋殼，額頭兩根短觸角。",
+      "placement_options": [
+        "嘴角兩側",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/pk027.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW001",
+      "category": "q_cartoon",
+      "source": "new_q版",
+      "title": "Q 版睡醒小太陽",
+      "visual": "○|||",
+      "draw_hint": "單色畫圓太陽和短光芒。",
+      "placement_options": [
+        "半邊臉頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new001-q.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW002",
+      "category": "q_cartoon",
+      "source": "new_q版",
+      "title": "Q 版泡泡眼",
+      "visual": "○○",
+      "draw_hint": "單色在眼周畫兩個泡泡框。",
+      "placement_options": [
+        "鼻下",
+        "嘴邊",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new002-q.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "NEW003",
+      "category": "q_cartoon",
+      "source": "new_q版",
+      "title": "Q 版小魔法師",
+      "visual": "△☆",
+      "draw_hint": "單色畫尖帽和一顆小星。",
+      "placement_options": [
+        "額頭",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new003-q.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW004",
+      "category": "q_cartoon",
+      "source": "new_q版",
+      "title": "Q 版打瞌睡 Z 字",
+      "visual": "Zzz",
+      "draw_hint": "單色在眉尾旁畫三個 Z。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new004-q-z.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW006",
+      "category": "q_cartoon",
+      "source": "new_q版",
+      "title": "Q 版害羞泡麵頭",
+      "visual": "///",
+      "draw_hint": "單色畫三圈或三根捲髮，兩頰短線。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/new006-q.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW008",
+      "category": "q_animals",
+      "source": "new_q版",
+      "title": "Q 版倉鼠腮幫",
+      "visual": "○○▯",
+      "draw_hint": "單色畫兩個圓腮幫和一顆小門牙。",
+      "placement_options": [
+        "嘴邊",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new008-q.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW010",
+      "category": "q_animals",
+      "source": "new_q版",
+      "title": "Q 版小鹿角",
+      "visual": "Y Y",
+      "draw_hint": "單色額頭兩側畫短鹿角。",
+      "placement_options": [
+        "鼻下",
+        "嘴角",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new010-q.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW011",
+      "category": "q_animals",
+      "source": "new_q版",
+      "title": "Q 版狐狸眼線",
+      "visual": "> <",
+      "draw_hint": "單色眼尾畫上揚短眼線和小鼻。",
+      "placement_options": [
+        "單眼周圍",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/new011-q.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW012",
+      "category": "q_animals",
+      "source": "new_q版",
+      "title": "Q 版章魚嘴",
+      "visual": "Oooo",
+      "draw_hint": "單色嘴周圍畫小圓吸盤和 O 嘴。",
+      "placement_options": [
+        "單眼周圍",
+        "手心",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/new012-q.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW013",
+      "category": "mahjong_poker",
+      "source": "new_q版",
+      "title": "黑桃 A 額頭牌",
+      "visual": "A♠",
+      "draw_hint": "額頭畫小撲克牌 A 黑桃。",
+      "placement_options": [
+        "雙頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new013-a.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "NEW015",
+      "category": "mahjong_poker",
+      "source": "new_q版",
+      "title": "梅花幸運草",
+      "visual": "♣",
+      "draw_hint": "臉頰畫梅花符號當幸運草。",
+      "placement_options": [
+        "左右臉頰",
+        "手背",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new015.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "NEW016",
+      "category": "mahjong_poker",
+      "source": "new_q版",
+      "title": "方塊鑽石臉",
+      "visual": "♦",
+      "draw_hint": "兩頰各畫一顆方塊鑽石。",
+      "placement_options": [
+        "眉毛位置",
+        "手背",
+        "額頭"
+      ],
+      "image": "assets/face-patterns/new016.jpg",
+      "variant_group": "cards_tiles"
+    },
+    {
+      "id": "NEW023",
+      "category": "cartoon_symbols",
+      "source": "new_q版",
+      "title": "爆筋十字",
+      "visual": "怒",
+      "draw_hint": "太陽穴畫漫畫爆筋符號。",
+      "placement_options": [
+        "眼周",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/new023.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "NEW024",
+      "category": "cartoon_symbols",
+      "source": "new_q版",
+      "title": "問號滿頭",
+      "visual": "???",
+      "draw_hint": "額頭畫三個問號。",
+      "placement_options": [
+        "鼻下",
+        "嘴邊",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/new024.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "NEW025",
+      "category": "cartoon_symbols",
+      "source": "new_q版",
+      "title": "幸運彩帶",
+      "visual": "〰★",
+      "draw_hint": "臉側畫波浪彩帶和小星。",
+      "placement_options": [
+        "雙頰",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/new025.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "NEW027",
+      "category": "cartoon_symbols",
+      "source": "new_q版",
+      "title": "漫畫汗滴",
+      "visual": "💧",
+      "draw_hint": "太陽穴畫一顆大汗滴。",
+      "placement_options": [
+        "額頭側邊",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new027.jpg",
+      "variant_group": "tears_sweat"
+    },
+    {
+      "id": "NEW028",
+      "category": "cartoon_symbols",
+      "source": "new_q版",
+      "title": "勝利 V 臉",
+      "visual": "V",
+      "draw_hint": "臉頰畫大 V 和星星。",
+      "placement_options": [
+        "鼻子兩側",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/new028-v.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "NEW029",
+      "category": "classic_face",
+      "source": "new_q版",
+      "title": "鬍子蝴蝶結",
+      "visual": "∞",
+      "draw_hint": "鼻下畫蝴蝶結形鬍子。",
+      "placement_options": [
+        "左臉頰",
+        "手心",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new029.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW030",
+      "category": "classic_face",
+      "source": "new_q版",
+      "title": "迷你假酒窩",
+      "visual": "⌣⌣",
+      "draw_hint": "嘴角兩側畫短弧酒窩。",
+      "placement_options": [
+        "右臉頰",
+        "手背",
+        "下巴"
+      ],
+      "image": "assets/face-patterns/new030.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "NEW031",
+      "category": "classic_face",
+      "source": "new_q版",
+      "title": "眼角小翅膀",
+      "visual": "≺ ≻",
+      "draw_hint": "兩眼外側畫小翅膀線。",
+      "placement_options": [
+        "鼻尖",
+        "手背",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/new031.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "NEW033",
+      "category": "q_cartoon",
+      "source": "user_added",
+      "title": "襪子",
+      "visual": "襪",
+      "draw_hint": "畫一隻短襪外框，襪口加一條線。",
+      "placement_options": [
+        "手背",
+        "手心",
+        "左臉頰"
+      ],
+      "image": "assets/face-patterns/sock-basic.jpg",
+      "variant_group": "socks"
+    },
+    {
+      "id": "NEW034",
+      "category": "q_animals",
+      "source": "user_added",
+      "title": "泡泡小魚",
+      "visual": "魚",
+      "draw_hint": "臉頰畫一條小魚，旁邊點三顆泡泡。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰"
+      ],
+      "variant_group": "fish"
+    },
+    {
+      "id": "NEW036",
+      "category": "q_cartoon",
+      "source": "user_added",
+      "title": "草莓腮紅",
+      "visual": "莓",
+      "draw_hint": "臉頰畫小草莓外形，加點點籽和葉子。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰"
+      ],
+      "variant_group": "fruit"
+    },
+    {
+      "id": "NEW037",
+      "category": "cartoon_symbols",
+      "source": "user_added",
+      "title": "小彗星",
+      "visual": "☄",
+      "draw_hint": "額頭側邊畫一顆小星星，後面拖三條短尾巴。",
+      "placement_options": [
+        "額頭側邊",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "variant_group": "space"
+    },
+    {
+      "id": "IMG001",
+      "category": "face_reference",
+      "source": "jpg_reference",
+      "title": "包公臉",
+      "visual": "包公風黑白臉譜",
+      "draw_hint": "包公風簡化臉譜：黑臉、白額紋、紅臉頰。",
+      "aliases": [
+        "包公"
+      ],
+      "image": "assets/face-patterns/baogong-mask.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "IMG002",
+      "category": "face_reference",
+      "source": "jpg_reference",
+      "title": "張飛臉",
+      "visual": "張飛風粗線臉譜",
+      "draw_hint": "張飛風簡化臉譜：粗黑眉、中心線、紅嘴線。",
+      "aliases": [
+        "張飛"
+      ],
+      "image": "assets/face-patterns/zhangfei-mask.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "IMG003",
+      "category": "face_reference",
+      "source": "jpg_reference",
+      "title": "白臉殿下",
+      "visual": "白臉粗眉搞笑臉",
+      "draw_hint": "白底臉、粗眉、紅嘴，參考傻殿風格但不畫真人。",
+      "aliases": [
+        "白臉"
+      ],
+      "image": "assets/face-patterns/white-lord.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "IMG004",
+      "category": "face_reference",
+      "source": "jpg_reference",
+      "title": "捲髮眼鏡阿姨",
+      "visual": "包租婆風捲髮眼鏡",
+      "draw_hint": "捲髮、方眼鏡、紅嘴，畫成搞笑阿姨風。",
+      "aliases": [
+        "包租婆"
+      ],
+      "image": "assets/face-patterns/landlady-curls.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "IMG006",
+      "category": "q_animals",
+      "source": "jpg_reference",
+      "title": "老虎紋",
+      "visual": "額頭老虎紋",
+      "draw_hint": "額頭畫虎紋，兩側加短斜線。",
+      "aliases": [
+        "老虎"
+      ],
+      "image": "assets/face-patterns/tiger-stripes.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "IMG007",
+      "category": "cartoon_symbols",
+      "source": "jpg_reference",
+      "title": "彩虹臉頰",
+      "visual": "小彩虹弧線",
+      "draw_hint": "臉頰或手背畫五色弧線。",
+      "aliases": [
+        "彩虹"
+      ],
+      "image": "assets/face-patterns/rainbow-cheek.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "cheeks"
+    },
+    {
+      "id": "IMG008",
+      "category": "cartoon_symbols",
+      "source": "jpg_reference",
+      "title": "蝴蝶臉",
+      "visual": "簡化蝴蝶翅膀",
+      "draw_hint": "眼旁或臉頰畫左右翅膀和身體線。",
+      "aliases": [
+        "蝴蝶"
+      ],
+      "image": "assets/face-patterns/butterfly.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ]
+    },
+    {
+      "id": "IMG009",
+      "category": "classic_face",
+      "source": "jpg_reference",
+      "title": "骷髏臉",
+      "visual": "簡化骷髏眼鼻",
+      "draw_hint": "白底骷髏、黑眼窩、鼻洞和牙線。",
+      "aliases": [
+        "骷髏"
+      ],
+      "image": "assets/face-patterns/skull.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "IMG015",
+      "category": "cartoon_symbols",
+      "source": "jpg_reference",
+      "title": "哭哭臉",
+      "visual": "眼淚臉",
+      "draw_hint": "眼下畫藍色淚線，嘴巴下彎。",
+      "aliases": [
+        "哭臉"
+      ],
+      "image": "assets/face-patterns/cry-face.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "tears_sweat"
+    },
+    {
+      "id": "IMG016",
+      "category": "cartoon_symbols",
+      "source": "jpg_reference",
+      "title": "閃亮寶石",
+      "visual": "◇",
+      "draw_hint": "額頭中央畫菱形寶石，四周加兩三個小光芒。",
+      "placement_options": [
+        "額頭",
+        "額頭側邊"
+      ],
+      "variant_group": "jewel",
+      "aliases": [
+        "寶石",
+        "小寶石"
+      ]
+    },
+    {
+      "id": "IMG018",
+      "category": "q_animals",
+      "source": "jpg_reference",
+      "title": "小蜘蛛",
+      "visual": "蜘蛛八腳",
+      "draw_hint": "畫黑色小蜘蛛和八隻腳。",
+      "aliases": [
+        "蜘蛛"
+      ],
+      "image": "assets/face-patterns/spider.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "IMG020",
+      "category": "q_animals",
+      "source": "jpg_reference",
+      "title": "瓢蟲",
+      "visual": "紅色瓢蟲",
+      "draw_hint": "紅圓甲殼、中線和黑點。",
+      "aliases": [
+        "瓢蟲"
+      ],
+      "image": "assets/face-patterns/ladybug.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ],
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "IMG021",
+      "category": "q_cartoon",
+      "source": "jpg_reference",
+      "title": "獨角獸角",
+      "visual": "額頭獨角獸角",
+      "draw_hint": "額頭畫三角角和彩色弧線。",
+      "aliases": [
+        "獨角獸"
+      ],
+      "image": "assets/face-patterns/unicorn.jpg",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背",
+        "手心",
+        "額頭側邊"
+      ]
+    },
+    {
+      "id": "NEW038",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "媒婆痣",
+      "visual": "痣",
+      "draw_hint": "嘴角旁畫一顆大黑痣，可加兩三根短毛。",
+      "placement_options": [
+        "嘴角旁",
+        "左臉頰",
+        "右臉頰"
+      ],
+      "image": "assets/face-patterns/new038.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW040",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "粗框眼鏡",
+      "visual": "眼鏡",
+      "draw_hint": "眼睛周圍畫一副粗框圓眼鏡。",
+      "placement_options": [
+        "眼周"
+      ],
+      "image": "assets/face-patterns/new040.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "NEW041",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "落腮鬍渣",
+      "visual": "鬍渣",
+      "draw_hint": "下巴和嘴邊點滿短短鬍渣。",
+      "placement_options": [
+        "下巴",
+        "嘴邊"
+      ],
+      "image": "assets/face-patterns/new041.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "NEW042",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "嘴角飯粒",
+      "visual": "飯粒",
+      "draw_hint": "嘴角旁畫幾顆白色飯粒。",
+      "placement_options": [
+        "嘴角旁"
+      ],
+      "image": "assets/face-patterns/new042.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "NEW044",
+      "category": "q_animals",
+      "source": "user_funny_face",
+      "title": "貓耳朵",
+      "visual": "貓耳",
+      "draw_hint": "額頭兩側畫兩個簡單三角貓耳。",
+      "placement_options": [
+        "額頭兩側"
+      ],
+      "image": "assets/face-patterns/new044.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW045",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "鹹蛋超人眼罩",
+      "visual": "眼罩",
+      "draw_hint": "眼睛周圍畫左右相連的大眼罩。",
+      "placement_options": [
+        "眼周"
+      ],
+      "image": "assets/face-patterns/new045.jpg",
+      "variant_group": "eye_marks"
+    },
+    {
+      "id": "NEW046",
+      "category": "classic_face",
+      "source": "user_funny_face",
+      "title": "卍字額頭印",
+      "visual": "卍",
+      "draw_hint": "額頭畫一個簡單卍字，線條粗一點。",
+      "placement_options": [
+        "額頭"
+      ],
+      "image": "assets/face-patterns/new046.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK030",
+      "category": "q_cartoon",
+      "source": "web_inspired_funny_face",
+      "title": "小怪獸尖牙",
+      "visual": "牙",
+      "draw_hint": "嘴邊畫兩顆尖牙和怪獸表情。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk030.jpg",
+      "variant_group": "mouth_teeth"
+    },
+    {
+      "id": "PK032",
+      "category": "q_cartoon",
+      "source": "web_inspired_funny_face",
+      "title": "幽靈飄飄",
+      "visual": "幽靈",
+      "draw_hint": "臉頰畫一隻飄起來的小幽靈。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk032.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK035",
+      "category": "cartoon_symbols",
+      "source": "web_inspired_funny_face",
+      "title": "月亮星星",
+      "visual": "月星",
+      "draw_hint": "額頭側邊畫月亮和星星。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk035.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "PK036",
+      "category": "cartoon_symbols",
+      "source": "web_inspired_funny_face",
+      "title": "火焰印記",
+      "visual": "火焰",
+      "draw_hint": "臉頰畫一個簡單火焰。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk036.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "PK037",
+      "category": "q_cartoon",
+      "source": "web_inspired_funny_face",
+      "title": "機器人方臉",
+      "visual": "機器人",
+      "draw_hint": "臉頰畫方形機器人表情。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk037.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK038",
+      "category": "q_animals",
+      "source": "web_inspired_funny_face",
+      "title": "恐龍腳印",
+      "visual": "腳印",
+      "draw_hint": "臉頰畫三趾恐龍腳印。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk038.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK039",
+      "category": "q_animals",
+      "source": "web_inspired_funny_face",
+      "title": "小鯊魚",
+      "visual": "鯊魚",
+      "draw_hint": "臉側畫一隻簡單小鯊魚。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk039.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "PK040",
+      "category": "cartoon_symbols",
+      "source": "web_inspired_funny_face",
+      "title": "魔法棒星星",
+      "visual": "星棒",
+      "draw_hint": "眼角畫星星和一支魔法棒。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk040.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "PK041",
+      "category": "q_cartoon",
+      "source": "web_inspired_funny_face",
+      "title": "甜甜圈",
+      "visual": "甜甜圈",
+      "draw_hint": "臉頰畫一個有彩糖的甜甜圈。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk041.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "PK042",
+      "category": "q_cartoon",
+      "source": "web_inspired_funny_face",
+      "title": "太空火箭",
+      "visual": "火箭",
+      "draw_hint": "臉頰畫一支小火箭。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/pk042.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW047",
+      "category": "classic_face",
+      "source": "added_to_150",
+      "title": "海盜鬍子",
+      "visual": "鬍",
+      "draw_hint": "嘴邊畫兩撇海盜鬍子。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new047.jpg",
+      "variant_group": "moustache"
+    },
+    {
+      "id": "NEW048",
+      "category": "cartoon_symbols",
+      "source": "added_to_150",
+      "title": "彩虹眉",
+      "visual": "彩眉",
+      "draw_hint": "眉毛上方畫三色彩虹眉。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new048.jpg",
+      "variant_group": "eyebrows"
+    },
+    {
+      "id": "NEW049",
+      "category": "q_animals",
+      "source": "added_to_150",
+      "title": "小蝙蝠",
+      "visual": "蝙蝠",
+      "draw_hint": "臉頰畫一隻簡單小蝙蝠。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new049.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW050",
+      "category": "cartoon_symbols",
+      "source": "added_to_150",
+      "title": "蜘蛛網",
+      "visual": "蛛網",
+      "draw_hint": "臉頰畫一角蜘蛛網。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new050.jpg",
+      "variant_group": "symbols"
+    },
+    {
+      "id": "NEW051",
+      "category": "q_animals",
+      "source": "added_to_150",
+      "title": "小蜜蜂",
+      "visual": "蜜蜂",
+      "draw_hint": "臉頰畫黃黑條紋小蜜蜂。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new051.jpg",
+      "variant_group": "animal_faces"
+    },
+    {
+      "id": "NEW053",
+      "category": "q_cartoon",
+      "source": "added_to_150",
+      "title": "愛哭鼻涕泡",
+      "visual": "鼻涕泡",
+      "draw_hint": "鼻子旁畫一顆透明鼻涕泡。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new053.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW055",
+      "category": "q_cartoon",
+      "source": "added_to_150",
+      "title": "忍者頭帶",
+      "visual": "忍者",
+      "draw_hint": "額頭畫一條忍者頭帶。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new055.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW056",
+      "category": "q_cartoon",
+      "source": "added_to_150",
+      "title": "外星飛碟",
+      "visual": "飛碟",
+      "draw_hint": "臉頰畫一台小飛碟。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "額頭側邊"
+      ],
+      "image": "assets/face-patterns/new056.jpg",
+      "variant_group": "character_faces"
+    },
+    {
+      "id": "NEW057",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "小丑紅鼻子",
+      "visual": "●",
+      "draw_hint": "鼻尖畫一個大紅圓。",
+      "placement_options": [
+        "鼻尖",
+        "左臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new057.jpg"
+    },
+    {
+      "id": "NEW058",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "單邊酒窩加星星",
+      "visual": "☆",
+      "draw_hint": "一邊酒窩旁畫小星星。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new058.jpg"
+    },
+    {
+      "id": "NEW059",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "嘴角小虎牙",
+      "visual": "▼",
+      "draw_hint": "嘴角下方畫一顆小虎牙。",
+      "placement_options": [
+        "嘴邊",
+        "下巴",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new059.jpg"
+    },
+    {
+      "id": "NEW060",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "額頭 OK 繃",
+      "visual": "▭",
+      "draw_hint": "額頭畫一條 OK 繃。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new060.jpg"
+    },
+    {
+      "id": "NEW061",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "鼻樑雀斑",
+      "visual": "∴",
+      "draw_hint": "鼻樑兩側點小雀斑。",
+      "placement_options": [
+        "鼻樑",
+        "雙頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new061.jpg"
+    },
+    {
+      "id": "NEW062",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "Q 版企鵝臉",
+      "visual": "🐧",
+      "draw_hint": "額頭畫企鵝頭和橘色嘴。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new062.jpg"
+    },
+    {
+      "id": "NEW063",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "無尾熊鼻子",
+      "visual": "●",
+      "draw_hint": "鼻子畫成大橢圓灰鼻。",
+      "placement_options": [
+        "鼻尖",
+        "額頭",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new063.jpg"
+    },
+    {
+      "id": "NEW064",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "長頸鹿斑點",
+      "visual": "斑",
+      "draw_hint": "臉上散布棕色斑點。",
+      "placement_options": [
+        "雙頰",
+        "額頭",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new064.jpg"
+    },
+    {
+      "id": "NEW065",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "河豚鼓臉",
+      "visual": "○",
+      "draw_hint": "臉頰畫大圓鼓起。",
+      "placement_options": [
+        "雙頰",
+        "下巴",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new065.jpg"
+    },
+    {
+      "id": "NEW066",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "小豬耳朵",
+      "visual": "耳",
+      "draw_hint": "額頭兩側畫粉紅豬耳朵。",
+      "placement_options": [
+        "額頭",
+        "雙頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new066.jpg"
+    },
+    {
+      "id": "NEW067",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "音符耳環",
+      "visual": "♪",
+      "draw_hint": "耳邊畫一個音符。",
+      "placement_options": [
+        "耳邊",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new067.jpg"
+    },
+    {
+      "id": "NEW068",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "愛心眼鏡框",
+      "visual": "♡♡",
+      "draw_hint": "兩眼畫愛心框眼鏡。",
+      "placement_options": [
+        "眼周",
+        "額頭",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new068.jpg"
+    },
+    {
+      "id": "NEW069",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "雲朵眉毛",
+      "visual": "☁",
+      "draw_hint": "眉毛改畫兩朵雲。",
+      "placement_options": [
+        "眉毛",
+        "額頭",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new069.jpg"
+    },
+    {
+      "id": "NEW070",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "月亮耳環",
+      "visual": "☾",
+      "draw_hint": "耳邊畫彎月。",
+      "placement_options": [
+        "耳邊",
+        "左臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new070.jpg"
+    },
+    {
+      "id": "NEW071",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "糖果漩渦",
+      "visual": "◎",
+      "draw_hint": "臉頰畫紅白漩渦糖。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new071.jpg"
+    },
+    {
+      "id": "NEW072",
+      "category": "mahjong_poker",
+      "source": "coin_20261229",
+      "title": "麻將白板框",
+      "visual": "▯",
+      "draw_hint": "額頭畫白板麻將框。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new072.jpg"
+    },
+    {
+      "id": "NEW073",
+      "category": "mahjong_poker",
+      "source": "coin_20261229",
+      "title": "東風字",
+      "visual": "東",
+      "draw_hint": "額頭寫東字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new073.jpg"
+    },
+    {
+      "id": "NEW074",
+      "category": "mahjong_poker",
+      "source": "coin_20261229",
+      "title": "籌碼疊疊樂",
+      "visual": "籌",
+      "draw_hint": "臉頰畫三層籌碼。",
+      "placement_options": [
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new074.jpg"
+    },
+    {
+      "id": "NEW075",
+      "category": "mahjong_poker",
+      "source": "coin_20261229",
+      "title": "All-in 火焰字",
+      "visual": "ALL",
+      "draw_hint": "額頭寫 ALL-IN。",
+      "placement_options": [
+        "額頭",
+        "雙頰",
+        "手心"
+      ],
+      "image": "assets/face-patterns/new075.jpg"
+    },
+    {
+      "id": "NEW076",
+      "category": "mahjong_poker",
+      "source": "coin_20261229",
+      "title": "聽牌燈泡",
+      "visual": "💡",
+      "draw_hint": "額頭畫亮燈泡。",
+      "placement_options": [
+        "額頭",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new076.jpg"
+    },
+    {
+      "id": "NEW077",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "額頭寫「呆」",
+      "visual": "呆",
+      "draw_hint": "額頭中央寫一個大大的呆字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new077.jpg"
+    },
+    {
+      "id": "NEW078",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "額頭寫「牛」",
+      "visual": "牛",
+      "draw_hint": "額頭中央寫一個大大的牛字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new078.jpg"
+    },
+    {
+      "id": "NEW079",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "額頭寫「犬」",
+      "visual": "犬",
+      "draw_hint": "額頭中央寫一個大大的犬字。",
+      "placement_options": [
+        "額頭",
+        "手心",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new079.jpg"
+    },
+    {
+      "id": "NEW080",
+      "category": "q_cartoon",
+      "source": "coin_20261229",
+      "title": "八家將線條",
+      "visual": "八",
+      "draw_hint": "臉頰畫彩色粗線條，像陣頭臉譜。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new080.jpg"
+    },
+    {
+      "id": "NEW081",
+      "category": "q_cartoon",
+      "source": "coin_20261229",
+      "title": "殭屍符咒",
+      "visual": "定",
+      "draw_hint": "額頭畫長條符，寫定字。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new081.jpg"
+    },
+    {
+      "id": "NEW082",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "孫悟空金箍",
+      "visual": "箍",
+      "draw_hint": "額頭畫金色頭箍加紅點。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new082.jpg"
+    },
+    {
+      "id": "NEW083",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "關公紅臉",
+      "visual": "關",
+      "draw_hint": "雙頰塗紅，畫長鬍子。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new083.jpg"
+    },
+    {
+      "id": "NEW084",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "招財貓掌",
+      "visual": "掌",
+      "draw_hint": "臉頰畫貓掌加金幣。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new084.jpg"
+    },
+    {
+      "id": "NEW085",
+      "category": "q_cartoon",
+      "source": "coin_20261229",
+      "title": "達摩不倒翁",
+      "visual": "達",
+      "draw_hint": "額頭畫紅色達摩，眼睛留白。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new085.jpg"
+    },
+    {
+      "id": "NEW086",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "平安符御守",
+      "visual": "安",
+      "draw_hint": "臉頰畫小御守袋，寫安。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new086.jpg"
+    },
+    {
+      "id": "NEW087",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "濟公破帽",
+      "visual": "帽",
+      "draw_hint": "額頭畫歪掉的破帽子。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new087.jpg"
+    },
+    {
+      "id": "NEW088",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "囧字臉",
+      "visual": "囧",
+      "draw_hint": "眉毛八字，嘴巴畫方框。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new088.jpg"
+    },
+    {
+      "id": "NEW089",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "一束韭菜",
+      "visual": "韭",
+      "draw_hint": "額頭畫一束韭菜。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new089.jpg"
+    },
+    {
+      "id": "NEW090",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "嘴邊吃土",
+      "visual": "土",
+      "draw_hint": "嘴邊畫土堆和鏟子。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new090.jpg"
+    },
+    {
+      "id": "NEW091",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "領便當",
+      "visual": "當",
+      "draw_hint": "臉頰畫便當盒。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new091.jpg"
+    },
+    {
+      "id": "NEW092",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "社畜加班",
+      "visual": "班",
+      "draw_hint": "額頭寫加班。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new092.jpg"
+    },
+    {
+      "id": "NEW093",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "躺平小人",
+      "visual": "躺",
+      "draw_hint": "臉頰畫躺著的小人。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new093.jpg"
+    },
+    {
+      "id": "NEW094",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "狗掌印",
+      "visual": "掌",
+      "draw_hint": "臉頰畫大肉球加四個小趾。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new094.jpg"
+    },
+    {
+      "id": "NEW095",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "氣球串",
+      "visual": "球",
+      "draw_hint": "臉頰畫三顆氣球加捲線。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new095.jpg"
+    },
+    {
+      "id": "NEW096",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "雪花",
+      "visual": "雪",
+      "draw_hint": "額頭畫白色六角雪花。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new096.jpg"
+    },
+    {
+      "id": "NEW097",
+      "category": "cartoon_symbols",
+      "source": "coin_20261229",
+      "title": "笑臉徽章",
+      "visual": "笑",
+      "draw_hint": "臉頰畫黃色圓笑臉。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new097.jpg"
+    },
+    {
+      "id": "NEW098",
+      "category": "q_cartoon",
+      "source": "coin_20261229",
+      "title": "小小兵護目鏡",
+      "visual": "鏡",
+      "draw_hint": "兩眼畫大圓框加灰帶。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new098.jpg"
+    },
+    {
+      "id": "NEW099",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "憤怒鳥眉毛",
+      "visual": "怒",
+      "draw_hint": "粗黑連眉加紅臉頰。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new099.jpg"
+    },
+    {
+      "id": "NEW100",
+      "category": "classic_face",
+      "source": "coin_20261229",
+      "title": "縫線傷口",
+      "visual": "縫",
+      "draw_hint": "臉頰畫十字縫線。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new100.jpg"
+    },
+    {
+      "id": "NEW101",
+      "category": "q_animals",
+      "source": "coin_20261229",
+      "title": "斑點狗",
+      "visual": "斑",
+      "draw_hint": "臉上散布黑斑點加狗鼻。",
+      "placement_options": [
+        "額頭",
+        "左臉頰",
+        "右臉頰",
+        "手背"
+      ],
+      "image": "assets/face-patterns/new101.jpg"
+    }
+  ]
+}

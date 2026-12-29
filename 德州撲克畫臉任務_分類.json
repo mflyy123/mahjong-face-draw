@@ -1,0 +1,535 @@
+{
+  "title": "POKER FACE｜德州撲克畫臉任務分類",
+  "source_file": "德州撲克抽獎機_所有選項.txt",
+  "source_basis": "整理所有真正會指定誰被畫或畫什麼的任務；未指定圖案時，統一從 畫臉圖形_分類.json 抽隨機圖；另補充圖形、顏色、數字方向的新任務到 60 組。",
+  "draw_pattern_source": "畫臉圖形_分類.json",
+  "counts": {
+    "face_task_rules": 58,
+    "use_random_pattern": 50,
+    "fixed_pattern": 8
+  },
+  "face_task_rules": [
+    {
+      "id": "PFACE01",
+      "number": 1,
+      "original_number": 1,
+      "title": "棄牌的人被畫",
+      "text": "沒玩到最後的人，都要接受畫臉懲罰。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE02",
+      "number": 2,
+      "original_number": 2,
+      "title": "贏家的下一家",
+      "text": "贏家的下一家可以畫所有人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE03",
+      "number": 3,
+      "original_number": 3,
+      "title": "梅花出沒",
+      "text": "拿到 ♣ 的人可以畫贏家。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE04",
+      "number": 4,
+      "original_number": 4,
+      "title": "愛心大盲",
+      "text": "大盲往小盲方向第二家若有 ♥，要被大家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE05",
+      "number": 5,
+      "original_number": 5,
+      "title": "點數集合",
+      "text": "牌面加起來大於 30（2 張玩法為 15）的人，要被贏家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE06",
+      "number": 6,
+      "original_number": 6,
+      "title": "紅色護身符",
+      "text": "贏家有紅色牌就畫人，否則被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE07",
+      "number": 7,
+      "original_number": 7,
+      "title": "小盲遭殃",
+      "text": "小盲被大家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE08",
+      "number": 8,
+      "original_number": 8,
+      "title": "All in 的代價",
+      "text": "喊 All in 或下注 300 以上的人被大家畫",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE09",
+      "number": 9,
+      "original_number": 9,
+      "title": "射龍門",
+      "text": "下一張牌贏家射龍門：輸了扣 100 並被畫，贏了畫所有人；有 3 次機會。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE10",
+      "number": 10,
+      "original_number": 10,
+      "title": "紅黑猜猜樂",
+      "text": "贏家翻下一張牌猜紅或黑；猜對畫人，猜錯被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE11",
+      "number": 11,
+      "original_number": 11,
+      "title": "第一個棄牌",
+      "text": "第一個棄牌的人要被所有人畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE12",
+      "number": 12,
+      "original_number": 12,
+      "title": "籌碼逆轉",
+      "text": "贏家籌碼少於 500 就被畫，反之可以畫人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE13",
+      "number": 13,
+      "original_number": 13,
+      "title": "方塊權力",
+      "text": "贏家手上有 ♦ 就可以畫人；沒有則被所有人畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE14",
+      "number": 14,
+      "original_number": 14,
+      "title": "六以上",
+      "text": "手牌有 6 以上就能畫贏家；4 張玩法須至少有 2 張符合。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE15",
+      "number": 15,
+      "original_number": 15,
+      "title": "二十籌碼",
+      "text": "贏家算20的籌碼 ：單數畫人、雙數被畫，0 算雙數。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE16",
+      "number": 16,
+      "original_number": 16,
+      "title": "低牌逆襲",
+      "text": "以 A 最大、2 最小計算：有小於 8 的牌就能畫贏家；4 張玩法須 2 張符合。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE17",
+      "number": 17,
+      "original_number": 17,
+      "title": "愛心追殺",
+      "text": "拿到 ♥ 的人可以畫沒有 ♥ 的人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE18",
+      "number": 18,
+      "original_number": 18,
+      "title": "發牌人有愛",
+      "text": "發牌的人若有 ♥，就被大家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE19",
+      "number": 19,
+      "original_number": 19,
+      "title": "棄牌反攻",
+      "text": "這局棄牌的人可以畫贏家。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE20",
+      "number": 20,
+      "original_number": 20,
+      "title": "五以下",
+      "text": "手牌有 5 以下的人要被贏家畫；4 張玩法須 2 張符合。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE21",
+      "number": 21,
+      "original_number": 21,
+      "title": "黑色陣營",
+      "text": "手上有黑色牌就能畫贏家；4 張玩法須至少 2 張黑牌。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE22",
+      "number": 22,
+      "original_number": 22,
+      "title": "紅色陣營",
+      "text": "手上有紅色牌就能畫贏家；4 張玩法須至少 2 張紅牌。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE23",
+      "number": 23,
+      "original_number": 23,
+      "title": "葫蘆也遭殃",
+      "text": "贏家若以葫蘆獲勝，要被大家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE24",
+      "number": 24,
+      "original_number": 24,
+      "title": "比 7 大還小",
+      "text": "贏家翻下一張牌猜比 7 大或小；翻到 7 直接勝利並可畫 2 筆。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE25",
+      "number": 25,
+      "original_number": 25,
+      "title": "左右鄰居",
+      "text": "贏家可以畫左右兩邊的人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE26",
+      "number": 26,
+      "original_number": 26,
+      "title": "三條分水嶺",
+      "text": "贏家牌型比三條小就被畫；三條以上則畫所有人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE27",
+      "number": 27,
+      "original_number": 34,
+      "title": "畢卡索",
+      "text": "贏家有3,6,9(4張要有2個) 本局可用三種顏色畫人,反之被畫",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE28",
+      "number": 28,
+      "original_number": 43,
+      "title": "棒打出頭鳥",
+      "text": "本局曾加注且最後獲勝的人，要被所有人畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE29",
+      "number": 29,
+      "original_number": 44,
+      "title": "不當邊緣人",
+      "text": "本局沒跟著喊注、加注卻最後獲勝的人，要被所有人畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE30",
+      "number": 30,
+      "original_number": 45,
+      "title": "亂拿大牌",
+      "text": "每人手上有幾張 AKQJ，就要被所有人畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE31",
+      "number": 31,
+      "original_number": 46,
+      "title": "建築師巴布",
+      "text": "贏家有5,10(4張要有2個) 可畫一條 5 公分直線。反之被畫",
+      "use_random_pattern": false,
+      "fixed_pattern": "一條 5 公分直線"
+    },
+    {
+      "id": "PFACE32",
+      "number": 32,
+      "original_number": 47,
+      "title": "只有遠傳沒有距離",
+      "text": "贏家手機電量尾數單數 ,可畫所有人可選任一點畫一條直線直到臉部邊緣。反之被畫",
+      "use_random_pattern": false,
+      "fixed_pattern": "一條直線到臉部邊緣"
+    },
+    {
+      "id": "PFACE33",
+      "number": 33,
+      "original_number": 48,
+      "title": "愛玩手機",
+      "text": "最後一個玩手機或手機有出聲的被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE34",
+      "number": 34,
+      "original_number": 49,
+      "title": "喊牌是大爺",
+      "text": "有喊牌的人畫沒喊牌的人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE35",
+      "number": 35,
+      "original_number": 50,
+      "title": "過過王",
+      "text": "沒喊牌的人畫有喊牌的人。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE36",
+      "number": 36,
+      "original_number": 51,
+      "title": "我是豬頭",
+      "text": "其他人合力在贏家臉上畫一隻豬頭。",
+      "use_random_pattern": false,
+      "fixed_pattern": "一隻豬頭"
+    },
+    {
+      "id": "PFACE37",
+      "number": 37,
+      "original_number": 52,
+      "title": "我是狗頭",
+      "text": "其他人合力在贏家臉上畫一隻狗頭。",
+      "use_random_pattern": false,
+      "fixed_pattern": "一隻狗頭"
+    },
+    {
+      "id": "PFACE38",
+      "number": 38,
+      "original_number": 53,
+      "title": "我是貓貓",
+      "text": "其他人合力在贏家臉上畫一隻貓貓。",
+      "use_random_pattern": false,
+      "fixed_pattern": "一隻貓貓"
+    },
+    {
+      "id": "PFACE39",
+      "number": 39,
+      "original_number": 57,
+      "title": "看著我的眼睛說",
+      "text": "贏家抽一張牌並說它比 7 大或小；大家猜中就畫人，猜錯則被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE40",
+      "number": 40,
+      "original_number": null,
+      "title": "黑桃風暴",
+      "text": "本局贏家若拿到黑桃 AKQJ，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE41",
+      "number": 41,
+      "original_number": null,
+      "title": "紅心爆擊令",
+      "text": "本局贏家若紅心最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE42",
+      "number": 42,
+      "original_number": null,
+      "title": "梅花炸場",
+      "text": "本局贏家若梅花最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE43",
+      "number": 43,
+      "original_number": null,
+      "title": "方塊閃耀",
+      "text": "本局贏家若方塊最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE44",
+      "number": 44,
+      "original_number": null,
+      "title": "閃電封牌",
+      "text": "本局最後加注的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE45",
+      "number": 45,
+      "original_number": null,
+      "title": "皇冠點名",
+      "text": "本局贏家若是最大牌型，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE46",
+      "number": 46,
+      "original_number": null,
+      "title": "星爆全開",
+      "text": "本局第一個喊牌的人，可以指定一人畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE47",
+      "number": 47,
+      "original_number": null,
+      "title": "紅色警戒",
+      "text": "本局贏家若紅色牌最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE48",
+      "number": 48,
+      "original_number": null,
+      "title": "黑色王牌",
+      "text": "本局贏家若黑色牌最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE49",
+      "number": 49,
+      "original_number": null,
+      "title": "金色暴富線",
+      "text": "本局贏家若籌碼最多，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE50",
+      "number": 50,
+      "original_number": null,
+      "title": "藍色冷凍光",
+      "text": "本局最後一個跟注的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE51",
+      "number": 51,
+      "original_number": null,
+      "title": "綠色幸運波",
+      "text": "本局最先棄牌的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE52",
+      "number": 52,
+      "original_number": null,
+      "title": "紫色魔王印",
+      "text": "本局贏家3條以上牌型，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE53",
+      "number": 53,
+      "original_number": null,
+      "title": "777",
+      "text": "本局贏家若牌面出現 7(含底池牌)，可以指定一人畫 777 ，反之被畫 777 ",
+      "use_random_pattern": false,
+      "fixed_pattern": "777"
+    },
+    {
+      "id": "PFACE54",
+      "number": 54,
+      "original_number": null,
+      "title": "888",
+      "text": "本局贏家若牌面出現 8(含底池牌)，可以指定一人畫 888 ；反之被畫 888 ",
+      "use_random_pattern": false,
+      "fixed_pattern": "888"
+    },
+    {
+      "id": "PFACE55",
+      "number": 55,
+      "original_number": null,
+      "title": "999 終結者",
+      "text": "本局贏家若牌面出現 9(含底池牌)，可以指定一人畫999；反之被畫 999",
+      "use_random_pattern": false,
+      "fixed_pattern": "999"
+    },
+    {
+      "id": "PFACE56",
+      "number": 56,
+      "original_number": null,
+      "title": "13 號禁區",
+      "text": "本局贏家若點數合計最接近 13,(26)，可以指定一人畫隨機圖；反之被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE57",
+      "number": 57,
+      "original_number": null,
+      "title": "16 點爆裂",
+      "text": "本局點數合計超過 16(32) 的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE58",
+      "number": 58,
+      "original_number": null,
+      "title": "0 分防守王",
+      "text": "本局完全沒喊牌的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    }
+  ]
+}
