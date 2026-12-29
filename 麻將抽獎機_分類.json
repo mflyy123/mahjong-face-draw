@@ -450,6 +450,14 @@
       "text": "下一局紅中當萬能牌，可代替任何牌；紅中不能碰、不能槓。",
       "money_effect": "不加減錢；下一局紅中萬能",
       "changes_money": false
+    },
+    {
+      "id": "NEW21",
+      "type": "special",
+      "title": "胡了再來",
+      "text": "下一局胡牌的人不下莊，繼續打到有人胡第二次才結束。",
+      "money_effect": "不加減錢；下一局胡了再來",
+      "changes_money": false
     }
   ],
   "draw_pattern_policy": {
