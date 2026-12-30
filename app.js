@@ -262,18 +262,10 @@ function buildVariedPatternDrawOrder(patterns) {
 
 function shufflePatternPool(patterns) {
   const activePatterns = patterns.filter((pattern) => pattern.active !== false);
-  const withImage = activePatterns.filter((pattern) => pattern.image);
-  const withoutImage = activePatterns.filter((pattern) => !pattern.image);
-  if (!withImage.length) return buildVariedPatternDrawOrder(activePatterns).reverse();
-
-  // takeFromBag() pops from the end, so image-backed references are placed last
-  // to make the JPG previews appear early while keeping the round unique.
-  // Each side is arranged by similarity group to avoid streaks such as socks
-  // or eyebrow variants appearing back-to-back.
-  return [
-    ...buildVariedPatternDrawOrder(withoutImage).reverse(),
-    ...buildVariedPatternDrawOrder(withImage).reverse()
-  ];
+  // Pure random shuffle of the whole pool so every pattern, including newly
+  // added ones, has the same chance in every round. takeFromBag() pops
+  // from the end, so the shuffled list is used as-is.
+  return shuffle(activePatterns);
 }
 
 function snapshotUi() {
@@ -358,6 +350,7 @@ function saveAppState() {
     }
     window.localStorage.setItem(storageKey, JSON.stringify({
       version: 5,
+      dataToken: getVersionToken(state.dataVersion),
       mode: state.mode,
       bags: getBagState(),
       uiSnapshots: state.uiSnapshots
@@ -377,6 +370,13 @@ function restoreAppState(options = {}) {
     if (!saved || saved.version !== 5) return false;
 
     applyBagState(saved.bags);
+    // Bags saved under older data do not contain newly added patterns, so
+    // they would never be drawn. Refill pattern bags when data changed.
+    if (saved.dataToken !== getVersionToken(state.dataVersion)) {
+      state.patternBag = shufflePatternPool(state.patternData.patterns);
+      state.pokerPatternBag = shufflePatternPool(state.patternData.patterns);
+      state.standalonePatternBag = shufflePatternPool(state.patternData.patterns);
+    }
     state.uiSnapshots = saved.uiSnapshots || {};
     if (restoreMode && saved.mode) {
       setMode(saved.mode, { persist: false, restore: true });
