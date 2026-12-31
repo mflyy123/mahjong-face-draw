@@ -3,13 +3,13 @@
   "source_file": "德州撲克抽獎機_所有選項.txt",
   "source_basis": "扣除單純畫臉任務後的功能、金錢、資格、倍率或局內規則；已補充到 50 張，其中 10 張 SAFE 不加減籌碼。",
   "counts": {
-    "other_rules": 67,
-    "money_rules": 43,
+    "other_rules": 75,
+    "money_rules": 47,
     "safe_rules": 2,
-    "special_rules": 22,
-    "related_to_money": 65,
-    "not_related_to_money": 2,
-    "immediate_this_round": 67
+    "special_rules": 26,
+    "related_to_money": 60,
+    "not_related_to_money": 15,
+    "immediate_this_round": 75
   },
   "other_rules": [
     {
@@ -735,6 +735,86 @@
       "text": "往下翻一張,奇數男生放50去底池,偶數女生放50去底池。",
       "money_effect": "奇偶決定男女放50到底池",
       "changes_money": true
+    },
+    {
+      "id": "POTHER74",
+      "number": 74,
+      "type": "money",
+      "title": "翻牌全紅",
+      "text": "翻牌三張全紅色，贏家多收每人 50；全黑，贏家付每人 50。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER75",
+      "number": 75,
+      "type": "money",
+      "title": "公牌有 A",
+      "text": "公牌出現 A，輸家各放 50 到下局底池；沒 A，贏家放 50。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER76",
+      "number": 76,
+      "type": "money",
+      "title": "最小牌贏家",
+      "text": "用 2 當關鍵牌贏的人，多收每人 20。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER77",
+      "number": 77,
+      "type": "money",
+      "title": "同花色底牌",
+      "text": "底牌同花色還輸的人，贏家退他 50。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER78",
+      "number": 78,
+      "type": "special",
+      "title": "連續棄牌王",
+      "text": "這局棄牌最快的人，下局可以偷看一張公牌。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER79",
+      "number": 79,
+      "type": "special",
+      "title": "底牌公開一張",
+      "text": "下局每人亮出一（二）張底牌打（上家抽），另一（二）張不公開。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER80",
+      "number": 80,
+      "type": "special",
+      "title": "靜音局",
+      "text": "下局全程不能說話，說話的人放 50 到底池。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
+    },
+    {
+      "id": "POTHER81",
+      "number": 81,
+      "type": "special",
+      "title": "猜贏家",
+      "text": "開牌前每人猜誰贏，猜中的人跟贏家各收每人 20。",
+      "related_to_money": true,
+      "effect_timing": "本局立即結算",
+      "immediate_this_round": true
     }
   ]
 }

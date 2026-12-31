@@ -4,8 +4,8 @@
   "source_basis": "整理所有真正會指定誰被畫或畫什麼的任務；未指定圖案時，統一從 畫臉圖形_分類.json 抽隨機圖；另補充圖形、顏色、數字方向的新任務到 60 組。",
   "draw_pattern_source": "畫臉圖形_分類.json",
   "counts": {
-    "face_task_rules": 58,
-    "use_random_pattern": 50,
+    "face_task_rules": 62,
+    "use_random_pattern": 54,
     "fixed_pattern": 8
   },
   "face_task_rules": [
@@ -528,6 +528,34 @@
       "original_number": null,
       "title": "0 分防守王",
       "text": "本局完全沒喊牌的人，要被畫隨機圖。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE59",
+      "title": "底牌比大小",
+      "text": "底牌點數最小的人被大家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE60",
+      "title": "同點數",
+      "text": "底牌兩張同點數的人，畫所有人；沒有就贏家被畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE61",
+      "title": "公牌最大",
+      "text": "手上有公牌最大那張同點數的人，被贏家畫。",
+      "use_random_pattern": true,
+      "fixed_pattern": null
+    },
+    {
+      "id": "PFACE62",
+      "title": "生日最近",
+      "text": "生日的日期（不含月份）離今天的日期最近的人被大家畫；一樣近就一起被畫。",
       "use_random_pattern": true,
       "fixed_pattern": null
     }
